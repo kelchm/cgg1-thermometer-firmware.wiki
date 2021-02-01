@@ -9,6 +9,10 @@
 
 [[/images/cgg1-pcb.jpg]]
 
+### SoC Macro
+
+[[/images/cgg1-pcb-nrf52-macro.jpg]]
+
 ## Disassembly
 
 While not the easiest device to open up, it is possible to disassemble the CGG1 with very minimal damage.
