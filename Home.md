@@ -3,7 +3,13 @@
 - SOC: NRF52832-QFAA
 - Sensor: Sensirion SHTC3 (to be confirmed)
 
-# Disassembly
+## Photos
+
+### PCB
+
+[[/images/cgg1-pcb.jpg]]
+
+## Disassembly
 
 While not the easiest device to open up, it is possible to disassemble the CGG1 with very minimal damage.
 
